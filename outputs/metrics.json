@@ -1,0 +1,41 @@
+{
+  "classification_report": {
+    "first_degree": {
+      "precision": 0.8,
+      "recall": 0.6753246753246753,
+      "f1-score": 0.7323943661971831,
+      "support": 77.0
+    },
+    "second_degree": {
+      "precision": 0.71875,
+      "recall": 0.6133333333333333,
+      "f1-score": 0.6618705035971223,
+      "support": 75.0
+    },
+    "third_degree": {
+      "precision": 0.5964912280701754,
+      "recall": 1.0,
+      "f1-score": 0.7472527472527473,
+      "support": 34.0
+    },
+    "accuracy": 0.7096774193548387,
+    "macro avg": {
+      "precision": 0.7050804093567251,
+      "recall": 0.7628860028860028,
+      "f1-score": 0.7138392056823509,
+      "support": 186.0
+    },
+    "weighted avg": {
+      "precision": 0.7300373750235805,
+      "recall": 0.7096774193548387,
+      "f1-score": 0.7066733729761328,
+      "support": 186.0
+    }
+  },
+  "under_triage": {
+    "under_triage_rate": 0.11926605504587157,
+    "under_triaged_count": 13,
+    "total_severe_cases": 109
+  },
+  "avg_confidence": 0.597411332752115
+}

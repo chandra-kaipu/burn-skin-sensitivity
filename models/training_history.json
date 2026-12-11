@@ -1,0 +1,242 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 1.0275681201477498,
+    "train_macro_recall": 0.44170468372089006,
+    "val_loss": 0.9500014402054169,
+    "val_macro_recall": 0.5725165955429113,
+    "val_recall_per_class": {
+      "first_degree": 0.5131578947368421,
+      "second_degree": 0.3918918918918919,
+      "third_degree": 0.8125
+    }
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.8731313195144921,
+    "train_macro_recall": 0.6050277456930395,
+    "val_loss": 0.9148960958470355,
+    "val_macro_recall": 0.6005956614509246,
+    "val_recall_per_class": {
+      "first_degree": 0.5526315789473685,
+      "second_degree": 0.40540540540540543,
+      "third_degree": 0.84375
+    }
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.8103105709566707,
+    "train_macro_recall": 0.6433368523959128,
+    "val_loss": 0.8485504067861117,
+    "val_macro_recall": 0.6512417022285444,
+    "val_recall_per_class": {
+      "first_degree": 0.618421052631579,
+      "second_degree": 0.5540540540540541,
+      "third_degree": 0.78125
+    }
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.7676779573423821,
+    "train_macro_recall": 0.6891352515691102,
+    "val_loss": 0.8208721024649483,
+    "val_macro_recall": 0.6201102418207681,
+    "val_recall_per_class": {
+      "first_degree": 0.6052631578947368,
+      "second_degree": 0.5675675675675675,
+      "third_degree": 0.6875
+    }
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.729255963975226,
+    "train_macro_recall": 0.687425916799286,
+    "val_loss": 0.8145966490546426,
+    "val_macro_recall": 0.6643551446183026,
+    "val_recall_per_class": {
+      "first_degree": 0.631578947368421,
+      "second_degree": 0.4864864864864865,
+      "third_degree": 0.875
+    }
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.7035131020155566,
+    "train_macro_recall": 0.7050602124766687,
+    "val_loss": 0.7785509811652885,
+    "val_macro_recall": 0.6150574917022286,
+    "val_recall_per_class": {
+      "first_degree": 0.6973684210526315,
+      "second_degree": 0.5540540540540541,
+      "third_degree": 0.59375
+    }
+  },
+  {
+    "epoch": 7,
+    "train_loss": 0.66973643337774,
+    "train_macro_recall": 0.7296951008904063,
+    "val_loss": 0.7606880592775869,
+    "val_macro_recall": 0.6302157420578474,
+    "val_recall_per_class": {
+      "first_degree": 0.6710526315789473,
+      "second_degree": 0.5945945945945946,
+      "third_degree": 0.625
+    }
+  },
+  {
+    "epoch": 8,
+    "train_loss": 0.5807108917431525,
+    "train_macro_recall": 0.7733960354724904,
+    "val_loss": 0.7541362787341024,
+    "val_macro_recall": 0.6224217638691323,
+    "val_recall_per_class": {
+      "first_degree": 0.7236842105263158,
+      "second_degree": 0.581081081081081,
+      "third_degree": 0.5625
+    }
+  },
+  {
+    "epoch": 9,
+    "train_loss": 0.5667142606618112,
+    "train_macro_recall": 0.7736562154611507,
+    "val_loss": 0.7495164903965625,
+    "val_macro_recall": 0.6507379089615931,
+    "val_recall_per_class": {
+      "first_degree": 0.7368421052631579,
+      "second_degree": 0.6216216216216216,
+      "third_degree": 0.59375
+    }
+  },
+  {
+    "epoch": 10,
+    "train_loss": 0.5409429265741716,
+    "train_macro_recall": 0.7603140936687578,
+    "val_loss": 0.7682349649104443,
+    "val_macro_recall": 0.6330755097202466,
+    "val_recall_per_class": {
+      "first_degree": 0.6973684210526315,
+      "second_degree": 0.6081081081081081,
+      "third_degree": 0.59375
+    }
+  },
+  {
+    "epoch": 11,
+    "train_loss": 0.49201005676336457,
+    "train_macro_recall": 0.8045742295099503,
+    "val_loss": 0.7537412184935349,
+    "val_macro_recall": 0.6255186107159791,
+    "val_recall_per_class": {
+      "first_degree": 0.7236842105263158,
+      "second_degree": 0.6216216216216216,
+      "third_degree": 0.53125
+    }
+  },
+  {
+    "epoch": 12,
+    "train_loss": 0.4674454894330766,
+    "train_macro_recall": 0.8175832996921139,
+    "val_loss": 0.7404688518125933,
+    "val_macro_recall": 0.6522641062114746,
+    "val_recall_per_class": {
+      "first_degree": 0.7236842105263158,
+      "second_degree": 0.6081081081081081,
+      "third_degree": 0.625
+    }
+  },
+  {
+    "epoch": 13,
+    "train_loss": 0.4875033872169361,
+    "train_macro_recall": 0.8060867755269644,
+    "val_loss": 0.7417552038863465,
+    "val_macro_recall": 0.6387505926979612,
+    "val_recall_per_class": {
+      "first_degree": 0.7236842105263158,
+      "second_degree": 0.5675675675675675,
+      "third_degree": 0.625
+    }
+  },
+  {
+    "epoch": 14,
+    "train_loss": 0.43563900433088604,
+    "train_macro_recall": 0.8340962567616729,
+    "val_loss": 0.7648941081958812,
+    "val_macro_recall": 0.6392247510668563,
+    "val_recall_per_class": {
+      "first_degree": 0.6710526315789473,
+      "second_degree": 0.6216216216216216,
+      "third_degree": 0.625
+    }
+  },
+  {
+    "epoch": 15,
+    "train_loss": 0.4084301749865214,
+    "train_macro_recall": 0.847717307066722,
+    "val_loss": 0.7843022529895489,
+    "val_macro_recall": 0.6479966808914177,
+    "val_recall_per_class": {
+      "first_degree": 0.6973684210526315,
+      "second_degree": 0.6216216216216216,
+      "third_degree": 0.625
+    }
+  },
+  {
+    "epoch": 16,
+    "train_loss": 0.3953751369875077,
+    "train_macro_recall": 0.855622180027431,
+    "val_loss": 0.7901658933241289,
+    "val_macro_recall": 0.6496414177335229,
+    "val_recall_per_class": {
+      "first_degree": 0.6710526315789473,
+      "second_degree": 0.6216216216216216,
+      "third_degree": 0.65625
+    }
+  },
+  {
+    "epoch": 17,
+    "train_loss": 0.3943051963521723,
+    "train_macro_recall": 0.8531017770346287,
+    "val_loss": 0.799799837908902,
+    "val_macro_recall": 0.6434921763869133,
+    "val_recall_per_class": {
+      "first_degree": 0.6973684210526315,
+      "second_degree": 0.6081081081081081,
+      "third_degree": 0.625
+    }
+  },
+  {
+    "epoch": 18,
+    "train_loss": 0.35597384052667,
+    "train_macro_recall": 0.8734936268460752,
+    "val_loss": 0.8070992467167614,
+    "val_macro_recall": 0.6599839971550497,
+    "val_recall_per_class": {
+      "first_degree": 0.7105263157894737,
+      "second_degree": 0.6756756756756757,
+      "third_degree": 0.59375
+    }
+  },
+  {
+    "epoch": 19,
+    "train_loss": 0.3891474561384547,
+    "train_macro_recall": 0.8482765083258305,
+    "val_loss": 0.8213113218873411,
+    "val_macro_recall": 0.630378733997155,
+    "val_recall_per_class": {
+      "first_degree": 0.6842105263157895,
+      "second_degree": 0.6756756756756757,
+      "third_degree": 0.53125
+    }
+  },
+  {
+    "epoch": 20,
+    "train_loss": 0.3499421705279434,
+    "train_macro_recall": 0.86719118669384,
+    "val_loss": 0.8551275232336023,
+    "val_macro_recall": 0.6452999051683262,
+    "val_recall_per_class": {
+      "first_degree": 0.6842105263157895,
+      "second_degree": 0.6891891891891891,
+      "third_degree": 0.5625
+    }
+  }
+]
