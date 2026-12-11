@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Skin Burn Severity Classification from Photographs
 
 3rd Year Mini Project — classifies burn-wound photos by depth/severity
@@ -127,3 +128,6 @@ streamlit run app/streamlit_app.py
   a mini project, but claiming clinical readiness would be inaccurate.
 - This is a decision-support prototype, not a diagnostic device — the
   Streamlit app should show a disclaimer to this effect (already included).
+=======
+# burn-skin-sensitivity
+>>>>>>> ad0a972b5442bf4cbf8f7b085cdad154bdf627c4
